@@ -9,9 +9,13 @@ Welcome to the spa-boot-camp wiki!
 ### フロントエンド
 
 - React
+  - 今回の `MessageForm` などの component を作るために必要
 - redux
+  - component の状態 (state) を管理するもの
 - axios
+  - action に埋め込んで request を投げてくれるもの
 - material-ui
+  - CSS の代わりになる
 
 ### バックエンド
 - Flask
