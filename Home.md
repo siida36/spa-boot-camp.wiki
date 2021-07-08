@@ -15,7 +15,7 @@ Welcome to the spa-boot-camp wiki!
 - axios
   - action に埋め込んで request を投げてくれるもの
 - material-ui
-  - CSS の代わりになる
+  - CSS の代わりになるもの
 
 ### バックエンド
 - Flask
